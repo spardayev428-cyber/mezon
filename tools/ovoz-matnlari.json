@@ -1,0 +1,1124 @@
+[
+ {
+  "file": "audio/foizlar-0-0-1.mp3",
+  "s": "m",
+  "raw": "Salom! Bugun foizlarni o'rganamiz.",
+  "text": "Salom! Bugun foizlarni o'rganamiz.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-0-0-2.mp3",
+  "s": "m",
+  "raw": "Tasavvur qiling: bitta pirog 100 ta teng bo'lakka bo'lingan.",
+  "text": "Tasavvur qiling: bitta pirog 100 ta teng bo'lakka bo'lingan.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-0-0-3.mp3",
+  "s": "m",
+  "raw": "Foiz — shu 100 bo'lakdan nechtasini olganingiz. Mana, 25 bo'lak oldik.",
+  "text": "Foiz — shu 100 bo'lakdan nechtasini olganingiz. Mana, 25 bo'lak oldik.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-0-0-4.mp3",
+  "s": "m",
+  "raw": "25 bo'lak — bu 25 foiz, ya'ni pirogning chorak qismi.",
+  "text": "25 bo'lak — bu 25 foiz, ya'ni pirogning chorak qismi.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-0-0-5.mp3",
+  "s": "m",
+  "raw": "Foizni songa aylantirish uchun 100 ga bo'lamiz: 25 foiz teng 0,25.",
+  "text": "Foizni songa aylantirish uchun 100 ga bo'lamiz: 25 foiz — bu nol butun yuzdan yigirma besh.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-0-0-6.mp3",
+  "s": "m",
+  "raw": "Bir gap bilan: foiz — har 100 tadan nechta degani.",
+  "text": "Bir gap bilan: foiz — har 100 tadan nechta degani.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-1-0-1.mp3",
+  "s": "m",
+  "raw": "Foizlar hayotda har kuni uchraydi.",
+  "text": "Foizlar hayotda har kuni uchraydi.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-1-0-2.mp3",
+  "s": "m",
+  "raw": "Do'konda 20 foiz chegirma bo'lsa, 120 ming so'mlik krossovka 96 ming so'm bo'ladi.",
+  "text": "Do'konda 20 foiz chegirma bo'lsa, 120 ming so'mlik krossovka 96 ming so'm bo'ladi.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-1-0-3.mp3",
+  "s": "m",
+  "raw": "Bankka 1 million qo'ysangiz va yiliga 20 foiz bo'lsa, bir yilda 1 million 200 ming bo'ladi.",
+  "text": "Bankka 1 million qo'ysangiz va yiliga 20 foiz bo'lsa, bir yilda 1 million 200 ming bo'ladi.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-1-0-4.mp3",
+  "s": "m",
+  "raw": "Telefoningiz zaryadi ham foizda: 40 foiz — batareyaning 100 qismidan 40 tasi.",
+  "text": "Telefoningiz zaryadi ham foizda: 40 foiz — batareyaning 100 qismidan 40 tasi.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-0-1.mp3",
+  "s": "m",
+  "raw": "Misolni o'qiymiz: 250 ning 20% ini toping.",
+  "text": "Misolni o'qiymiz: 250 ning 20 foizini toping.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-0-2.mp3",
+  "s": "m",
+  "raw": "20% = 0,2",
+  "text": "20 foiz — bu nol butun o'ndan ikki.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-0-3.mp3",
+  "s": "m",
+  "raw": "250 × 0,2",
+  "text": "250 ni nol butun o'ndan ikkiga ko'paytiramiz.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-0-4.mp3",
+  "s": "m",
+  "raw": "Javob: 50.",
+  "text": "Javob: 50.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-1-1.mp3",
+  "s": "m",
+  "raw": "Misolni o'qiymiz: 80 000 so'mlik mahsulotga 25% chegirma. Yangi narx?",
+  "text": "Misolni o'qiymiz: 80 ming so'mlik mahsulotga 25 foiz chegirma berildi. Yangi narx qancha?",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-1-2.mp3",
+  "s": "m",
+  "raw": "Chegirma: 80 000 × 0,25 = 20 000",
+  "text": "Avval chegirmani topamiz: 80 mingni nol butun yuzdan yigirma beshga ko'paytirsak, 20 ming chiqadi.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-1-3.mp3",
+  "s": "m",
+  "raw": "80 000 − 20 000",
+  "text": "Endi 80 mingdan 20 mingni ayiramiz.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-1-4.mp3",
+  "s": "m",
+  "raw": "Javob: 60 000 so'm.",
+  "text": "Javob: 60 ming so'm.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-2-1.mp3",
+  "s": "m",
+  "raw": "Misolni o'qiymiz: Son 30% oshirilganda 260 bo'ldi. Dastlabki son?",
+  "text": "Misolni o'qiymiz: son 30 foizga oshirilganda 260 bo'ldi. Dastlabki son qancha edi?",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-2-2.mp3",
+  "s": "m",
+  "raw": "Son × 1,3 = 260",
+  "text": "30 foizga oshirish — bir butun o'ndan uchga ko'paytirish degani. Demak, son karra bir butun o'ndan uch teng 260.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-2-3.mp3",
+  "s": "m",
+  "raw": "Son = 260 : 1,3",
+  "text": "Sonni topish uchun 260 ni bir butun o'ndan uchga bo'lamiz.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-2-2-4.mp3",
+  "s": "m",
+  "raw": "Javob: 200.",
+  "text": "Javob: 200.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-3-0-1.mp3",
+  "s": "m",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "hand": true
+ },
+ {
+  "file": "audio/foizlar-3-0-2.mp3",
+  "s": "m",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-0-0-1.mp3",
+  "s": "m",
+  "raw": "Bugun logarifmlarni o'rganamiz. Qo'rqmang, bu oson.",
+  "text": "Bugun logarifmlarni o'rganamiz. Qo'rqmang, bu oson.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-0-0-2.mp3",
+  "s": "m",
+  "raw": "Logarifm — bu savol: ikkini nechanchi darajaga ko'tarsak, sakkiz chiqadi?",
+  "text": "Logarifm — bu savol: ikkini nechanchi darajaga ko'tarsak, sakkiz chiqadi?",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-0-0-3.mp3",
+  "s": "m",
+  "raw": "Ikkini o'ziga ko'paytirib boramiz: 2 karra 2 karra 2 — sakkiz. Uch marta ko'paytirdik.",
+  "text": "Ikkini o'ziga ko'paytirib boramiz: 2 karra 2 karra 2 — sakkiz. Uch marta ko'paytirdik.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-0-0-4.mp3",
+  "s": "m",
+  "raw": "Demak, log ikki sakkiz teng uch.",
+  "text": "Demak, ikki asosli logarifm sakkiz uchga teng.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-0-0-5.mp3",
+  "s": "m",
+  "raw": "Ukangizga shunday tushuntirasiz: ikkini necha marta ko'paytirsam sakkiz chiqadi? Uch marta.",
+  "text": "Ukangizga shunday tushuntirasiz: ikkini necha marta ko'paytirsam sakkiz chiqadi? Uch marta.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-0-0-6.mp3",
+  "s": "m",
+  "raw": "Eng muhim qoida: logarifmlar ayirmasi — bo'linmaning logarifmi.",
+  "text": "Eng muhim qoida: logarifmlar ayirmasi — bo'linmaning logarifmi.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-1-0-1.mp3",
+  "s": "m",
+  "raw": "Logarifm katta sonlarni qulay o'lchash uchun ishlatiladi.",
+  "text": "Logarifm katta sonlarni qulay o'lchash uchun ishlatiladi.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-1-0-2.mp3",
+  "s": "m",
+  "raw": "Tovush decibelda o'lchanadi: har 10 decibel — taxminan 10 barobar kuchliroq tovush.",
+  "text": "Tovush decibelda o'lchanadi: har 10 decibel — taxminan 10 barobar kuchliroq tovush.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-1-0-3.mp3",
+  "s": "m",
+  "raw": "Zilzila kuchi ham shunday: shkaladagi har bir birlik — taxminan 10 barobar katta tebranish.",
+  "text": "Zilzila kuchi ham shunday: shkaladagi har bir birlik — taxminan 10 barobar katta tebranish.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-0-1.mp3",
+  "s": "m",
+  "raw": "Misolni o'qiymiz: log₃ 81 = ?",
+  "text": "Misolni o'qiymiz: uch asosli logarifm 81 nechaga teng?",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-0-2.mp3",
+  "s": "m",
+  "raw": "3¹ = 3, 3² = 9, 3³ = 27, 3⁴ = 81",
+  "text": "Uchni ko'paytirib boramiz: 3, 9, 27, 81. To'rtinchi qadamda 81 chiqdi.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-0-3.mp3",
+  "s": "m",
+  "raw": "Javob: 4.",
+  "text": "Javob: 4.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-1-1.mp3",
+  "s": "m",
+  "raw": "Misolni o'qiymiz: log₂ 32 − log₂ 4 = ?",
+  "text": "Misolni o'qiymiz: ikki asosli logarifm 32 minus ikki asosli logarifm 4 nechaga teng?",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-1-2.mp3",
+  "s": "m",
+  "raw": "logₐx − logₐy = logₐ(x : y)",
+  "text": "Qoida: logarifmlar ayirmasi — bo'linmaning logarifmi.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-1-3.mp3",
+  "s": "m",
+  "raw": "log₂(32 : 4) = log₂ 8",
+  "text": "32 ni 4 ga bo'lamiz — 8. Demak, ikki asosli logarifm 8.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-1-4.mp3",
+  "s": "m",
+  "raw": "Javob: 3.",
+  "text": "Javob: 3.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-2-1.mp3",
+  "s": "m",
+  "raw": "Misolni o'qiymiz: log₂ 4 + log₂ 8 = ?",
+  "text": "Misolni o'qiymiz: ikki asosli logarifm 4 plyus ikki asosli logarifm 8 nechaga teng?",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-2-2.mp3",
+  "s": "m",
+  "raw": "log₂ 4 = 2, log₂ 8 = 3",
+  "text": "Ikki asosli logarifm 4 — bu 2, ikki asosli logarifm 8 — bu 3.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-2-3.mp3",
+  "s": "m",
+  "raw": "2 + 3",
+  "text": "Endi ularni qo'shamiz: 2 plyus 3.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-2-2-4.mp3",
+  "s": "m",
+  "raw": "Javob: 5.",
+  "text": "Javob: 5.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-3-0-1.mp3",
+  "s": "m",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "hand": true
+ },
+ {
+  "file": "audio/logarifmlar-3-0-2.mp3",
+  "s": "m",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-0-0-1.mp3",
+  "s": "f",
+  "raw": "Bugun kinematikani o'rganamiz — jism qanday harakatlanishini.",
+  "text": "Bugun kinematikani o'rganamiz — jism qanday harakatlanishini.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-0-0-2.mp3",
+  "s": "f",
+  "raw": "Uchta asosiy narsa bor: yo'l, vaqt va tezlik.",
+  "text": "Uchta asosiy narsa bor: yo'l, vaqt va tezlik.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-0-0-3.mp3",
+  "s": "f",
+  "raw": "Tezlik — yo'lni vaqtga bo'lganimiz.",
+  "text": "Tezlik — yo'lni vaqtga bo'lganimiz.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-0-0-4.mp3",
+  "s": "f",
+  "raw": "Mashina 120 kilometrni 2 soatda o'tdi. 120 ni 2 ga bo'lamiz — 60 kilometr soatiga.",
+  "text": "Mashina 120 kilometrni 2 soatda o'tdi. 120 ni 2 ga bo'lamiz — 60 kilometr soatiga.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-0-0-5.mp3",
+  "s": "f",
+  "raw": "Oddiy qilib aytganda: tezlik — har bir soatda qancha yo'l bosilgani.",
+  "text": "Oddiy qilib aytganda: tezlik — har bir soatda qancha yo'l bosilgani.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-1-0-1.mp3",
+  "s": "f",
+  "raw": "Birliklarga doim e'tibor bering — ko'p xatolar aynan shu yerda bo'ladi.",
+  "text": "Birliklarga doim e'tibor bering — ko'p xatolar aynan shu yerda bo'ladi.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-1-0-2.mp3",
+  "s": "f",
+  "raw": "Spidometr kilometr soatda ko'rsatadi, fizika masalalari esa ko'pincha metr sekundda.",
+  "text": "Spidometr kilometr soatda ko'rsatadi, fizika masalalari esa ko'pincha metr sekundda.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-1-0-3.mp3",
+  "s": "f",
+  "raw": "Kilometr soatdan metr sekundga o'tish uchun 3,6 ga bo'lamiz: 72 kilometr soat — 20 metr sekund.",
+  "text": "Kilometr soatdan metr sekundga o'tish uchun 3,6 ga bo'lamiz: 72 kilometr soat — 20 metr sekund.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-0-1.mp3",
+  "s": "f",
+  "raw": "Misolni o'qiymiz: Avtomobil 2 soatda 120 km yurdi. Tezligi?",
+  "text": "Misolni o'qiymiz: avtomobil 2 soatda 120 kilometr yurdi. Tezligi qancha?",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-0-2.mp3",
+  "s": "f",
+  "raw": "v = s / t = 120 : 2",
+  "text": "Tezlik — yo'lni vaqtga bo'lamiz: 120 ni 2 ga.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-0-3.mp3",
+  "s": "f",
+  "raw": "Javob: 60 km/soat.",
+  "text": "Javob: soatiga 60 kilometr.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-1-1.mp3",
+  "s": "f",
+  "raw": "Misolni o'qiymiz: 72 km/soat necha m/s?",
+  "text": "Misolni o'qiymiz: soatiga 72 kilometr — sekundiga necha metr?",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-1-2.mp3",
+  "s": "f",
+  "raw": "1 m/s = 3,6 km/soat",
+  "text": "Sekundiga 1 metr — bu soatiga 3,6 kilometr.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-1-3.mp3",
+  "s": "f",
+  "raw": "72 : 3,6",
+  "text": "Shuning uchun 72 ni 3,6 ga bo'lamiz.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-1-4.mp3",
+  "s": "f",
+  "raw": "Javob: 20 m/s.",
+  "text": "Javob: sekundiga 20 metr.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-2-1.mp3",
+  "s": "f",
+  "raw": "Misolni o'qiymiz: 5 m/s tezlik bilan 4 s. Yo'l?",
+  "text": "Misolni o'qiymiz: jism sekundiga 5 metr tezlik bilan 4 sekund harakatlandi. Qancha yo'l bosdi?",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-2-2.mp3",
+  "s": "f",
+  "raw": "s = v · t = 5 × 4",
+  "text": "Yo'l — tezlikni vaqtga ko'paytiramiz: 5 karra 4.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-2-2-3.mp3",
+  "s": "f",
+  "raw": "Javob: 20 m.",
+  "text": "Javob: 20 metr.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-3-0-1.mp3",
+  "s": "f",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "hand": true
+ },
+ {
+  "file": "audio/kinematika-3-0-2.mp3",
+  "s": "f",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "hand": true
+ },
+ {
+  "file": "audio/turkumlar-0-0-1.mp3",
+  "s": "o",
+  "raw": "Salom! Bugun so'z turkumlarini o'rganamiz. Har bir so'zning o'z oilasi bor.",
+  "text": "Salom! Bugun so'z turkumlarini o'rganamiz. Har bir so'zning o'z oilasi bor."
+ },
+ {
+  "file": "audio/turkumlar-0-0-2.mp3",
+  "s": "o",
+  "raw": "Eng ko'p uchraydigan uchtasi: ot, sifat va fe'l. Har birining o'z so'rog'i bor.",
+  "text": "Eng ko'p uchraydigan uchtasi: ot, sifat va fe'l. Har birining o'z so'rog'i bor."
+ },
+ {
+  "file": "audio/turkumlar-0-0-3.mp3",
+  "s": "o",
+  "raw": "Turkumni topish uchun so'zga so'roq beramiz. Kitob — nima? Demak, ot. Chiroyli — qanday? Demak, sifat.",
+  "text": "Turkumni topish uchun so'zga so'roq beramiz. Kitob — nima? Demak, ot. Chiroyli — qanday? Demak, sifat."
+ },
+ {
+  "file": "audio/turkumlar-0-0-4.mp3",
+  "s": "o",
+  "raw": "Eslab qoling: so'roq — kalit. To'g'ri so'roq bersangiz, turkum o'zi ochiladi.",
+  "text": "Eslab qoling: so'roq — kalit. To'g'ri so'roq bersangiz, turkum o'zi ochiladi."
+ },
+ {
+  "file": "audio/turkumlar-0-0-5.mp3",
+  "s": "o",
+  "raw": "Mustaqil so'zlar alohida ma'no bildiradi. Yordamchi so'zlar esa ularni bir-biriga bog'laydi.",
+  "text": "Mustaqil so'zlar alohida ma'no bildiradi. Yordamchi so'zlar esa ularni bir-biriga bog'laydi."
+ },
+ {
+  "file": "audio/turkumlar-1-0-1.mp3",
+  "s": "o",
+  "raw": "Endi turkumlarni gap ichida ko'ramiz.",
+  "text": "Endi turkumlarni gap ichida ko'ramiz."
+ },
+ {
+  "file": "audio/turkumlar-1-0-2.mp3",
+  "s": "o",
+  "raw": "Ukam tez yugurdi, degan gapda: ukam — ot, tez — ravish, yugurdi — fe'l.",
+  "text": "Ukam tez yugurdi, degan gapda: ukam — ot, tez — ravish, yugurdi — fe'l."
+ },
+ {
+  "file": "audio/turkumlar-1-0-3.mp3",
+  "s": "o",
+  "raw": "Ravish harakatning belgisini bildiradi va odatda fe'lga bog'lanadi: tez yugurdi, kecha keldi.",
+  "text": "Ravish harakatning belgisini bildiradi va odatda fe'lga bog'lanadi: tez yugurdi, kecha keldi."
+ },
+ {
+  "file": "audio/turkumlar-2-0-1.mp3",
+  "s": "o",
+  "raw": "Misolni o'qiymiz: «Daftar» qaysi turkum?",
+  "text": "Misolni o'qiymiz: Daftar qaysi turkum?"
+ },
+ {
+  "file": "audio/turkumlar-2-0-2.mp3",
+  "s": "o",
+  "raw": "So'roq beramiz: nima? — daftar",
+  "text": "So'roq beramiz: nima? — daftar"
+ },
+ {
+  "file": "audio/turkumlar-2-0-3.mp3",
+  "s": "o",
+  "raw": "Narsa nomini bildiradi",
+  "text": "Narsa nomini bildiradi"
+ },
+ {
+  "file": "audio/turkumlar-2-0-4.mp3",
+  "s": "o",
+  "raw": "Javob: Ot.",
+  "text": "Javob: Ot."
+ },
+ {
+  "file": "audio/turkumlar-2-1-1.mp3",
+  "s": "o",
+  "raw": "Misolni o'qiymiz: «Qizil olma» — «qizil» qaysi turkum?",
+  "text": "Misolni o'qiymiz: Qizil olma — qizil qaysi turkum?"
+ },
+ {
+  "file": "audio/turkumlar-2-1-2.mp3",
+  "s": "o",
+  "raw": "So'roq: qanday olma? — qizil",
+  "text": "So'roq: qanday olma? — qizil"
+ },
+ {
+  "file": "audio/turkumlar-2-1-3.mp3",
+  "s": "o",
+  "raw": "Belgini bildiradi va otga bog'langan",
+  "text": "Belgini bildiradi va otga bog'langan"
+ },
+ {
+  "file": "audio/turkumlar-2-1-4.mp3",
+  "s": "o",
+  "raw": "Javob: Sifat.",
+  "text": "Javob: Sifat."
+ },
+ {
+  "file": "audio/turkumlar-2-2-1.mp3",
+  "s": "o",
+  "raw": "Misolni o'qiymiz: «U kecha keldi» — «kecha» qaysi turkum?",
+  "text": "Misolni o'qiymiz: U kecha keldi — kecha qaysi turkum?"
+ },
+ {
+  "file": "audio/turkumlar-2-2-2.mp3",
+  "s": "o",
+  "raw": "So'roq: qachon keldi? — kecha",
+  "text": "So'roq: qachon keldi? — kecha"
+ },
+ {
+  "file": "audio/turkumlar-2-2-3.mp3",
+  "s": "o",
+  "raw": "Harakat paytini bildiradi, fe'lga bog'langan",
+  "text": "Harakat paytini bildiradi, fe'lga bog'langan"
+ },
+ {
+  "file": "audio/turkumlar-2-2-4.mp3",
+  "s": "o",
+  "raw": "Javob: Ravish.",
+  "text": "Javob: Ravish."
+ },
+ {
+  "file": "audio/turkumlar-3-0-1.mp3",
+  "s": "o",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman."
+ },
+ {
+  "file": "audio/turkumlar-3-0-2.mp3",
+  "s": "o",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing."
+ },
+ {
+  "file": "audio/temur-0-0-1.mp3",
+  "s": "t",
+  "raw": "Salom! Bugun Amir Temur va uning davlati haqida gaplashamiz.",
+  "text": "Salom! Bugun Amir Temur va uning davlati haqida gaplashamiz."
+ },
+ {
+  "file": "audio/temur-0-0-2.mp3",
+  "s": "t",
+  "raw": "Amir Temur 1336-yilda Kesh, ya'ni hozirgi Shahrisabz yaqinida tug'ilgan.",
+  "text": "Amir Temur 1336-yilda Kesh, ya'ni hozirgi Shahrisabz yaqinida tug'ilgan."
+ },
+ {
+  "file": "audio/temur-0-0-3.mp3",
+  "s": "t",
+  "raw": "1370-yilda u Movarounnahr hukmdori bo'ldi va Samarqandni poytaxt qildi.",
+  "text": "1370-yilda u Movarounnahr hukmdori bo'ldi va Samarqandni poytaxt qildi."
+ },
+ {
+  "file": "audio/temur-0-0-4.mp3",
+  "s": "t",
+  "raw": "1402-yilda Anqara jangida Usmonli sulton Boyazid Birinchini yengdi.",
+  "text": "1402-yilda Anqara jangida Usmonli sulton Boyazid Birinchini yengdi."
+ },
+ {
+  "file": "audio/temur-0-0-5.mp3",
+  "s": "t",
+  "raw": "Amir Temur 1405-yilda O'tror shahrida vafot etgan.",
+  "text": "Amir Temur 1405-yilda O'tror shahrida vafot etgan."
+ },
+ {
+  "file": "audio/temur-0-0-6.mp3",
+  "s": "t",
+  "raw": "Endi to'rtta sanani zanjir qilib takrorlaymiz: 1336, 1370, 1402 va 1405.",
+  "text": "Endi to'rtta sanani zanjir qilib takrorlaymiz: 1336, 1370, 1402 va 1405."
+ },
+ {
+  "file": "audio/temur-1-0-1.mp3",
+  "s": "t",
+  "raw": "Temuriylar merosini bugun ham o'z ko'zimiz bilan ko'rishimiz mumkin.",
+  "text": "Temuriylar merosini bugun ham o'z ko'zimiz bilan ko'rishimiz mumkin."
+ },
+ {
+  "file": "audio/temur-1-0-2.mp3",
+  "s": "t",
+  "raw": "Samarqanddagi Ulug'bek madrasasi va rasadxonasi, Shahrisabzdagi Oqsaroy — shu davr yodgorliklari.",
+  "text": "Samarqanddagi Ulug'bek madrasasi va rasadxonasi, Shahrisabzdagi Oqsaroy — shu davr yodgorliklari."
+ },
+ {
+  "file": "audio/temur-1-0-3.mp3",
+  "s": "t",
+  "raw": "Mirzo Ulug'bek — Amir Temurning nabirasi. U mashhur yulduzlar jadvalini tuzgan olim hukmdor.",
+  "text": "Mirzo Ulug'bek — Amir Temurning nabirasi. U mashhur yulduzlar jadvalini tuzgan olim hukmdor."
+ },
+ {
+  "file": "audio/temur-2-0-1.mp3",
+  "s": "t",
+  "raw": "Misolni o'qiymiz: Amir Temur qaysi shaharni poytaxt qilgan?",
+  "text": "Misolni o'qiymiz: Amir Temur qaysi shaharni poytaxt qilgan?"
+ },
+ {
+  "file": "audio/temur-2-0-2.mp3",
+  "s": "t",
+  "raw": "1370-yilda Movarounnahr hukmdori bo'ldi",
+  "text": "1370-yilda Movarounnahr hukmdori bo'ldi"
+ },
+ {
+  "file": "audio/temur-2-0-3.mp3",
+  "s": "t",
+  "raw": "Davlat markazi — eng katta va boy shahar",
+  "text": "Davlat markazi — eng katta va boy shahar"
+ },
+ {
+  "file": "audio/temur-2-0-4.mp3",
+  "s": "t",
+  "raw": "Javob: Samarqand.",
+  "text": "Javob: Samarqand."
+ },
+ {
+  "file": "audio/temur-2-1-1.mp3",
+  "s": "t",
+  "raw": "Misolni o'qiymiz: Anqara jangi qachon bo'lgan?",
+  "text": "Misolni o'qiymiz: Anqara jangi qachon bo'lgan?"
+ },
+ {
+  "file": "audio/temur-2-1-2.mp3",
+  "s": "t",
+  "raw": "Raqib — Usmonli sulton Boyazid I",
+  "text": "Raqib — Usmonli sulton Boyazid I"
+ },
+ {
+  "file": "audio/temur-2-1-3.mp3",
+  "s": "t",
+  "raw": "Temur g'alaba qozongan",
+  "text": "Temur g'alaba qozongan"
+ },
+ {
+  "file": "audio/temur-2-1-4.mp3",
+  "s": "t",
+  "raw": "Javob: 1402-yil.",
+  "text": "Javob: 1402-yil."
+ },
+ {
+  "file": "audio/temur-2-2-1.mp3",
+  "s": "t",
+  "raw": "Misolni o'qiymiz: Mirzo Ulug'bek Amir Temurga kim bo'ladi?",
+  "text": "Misolni o'qiymiz: Mirzo Ulug'bek Amir Temurga kim bo'ladi?"
+ },
+ {
+  "file": "audio/temur-2-2-2.mp3",
+  "s": "t",
+  "raw": "Ulug'bek — Shohruxning o'g'li",
+  "text": "Ulug'bek — Shohruxning o'g'li"
+ },
+ {
+  "file": "audio/temur-2-2-3.mp3",
+  "s": "t",
+  "raw": "Shohrux — Amir Temurning o'g'li",
+  "text": "Shohrux — Amir Temurning o'g'li"
+ },
+ {
+  "file": "audio/temur-2-2-4.mp3",
+  "s": "t",
+  "raw": "Javob: Nabirasi.",
+  "text": "Javob: Nabirasi."
+ },
+ {
+  "file": "audio/temur-3-0-1.mp3",
+  "s": "t",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman."
+ },
+ {
+  "file": "audio/temur-3-0-2.mp3",
+  "s": "t",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing."
+ },
+ {
+  "file": "audio/hujayra-0-0-1.mp3",
+  "s": "b",
+  "raw": "Salom! Bugun hujayrani o'rganamiz. U tirik organizmning eng kichik g'ishti.",
+  "text": "Salom! Bugun hujayrani o'rganamiz. U tirik organizmning eng kichik g'ishti."
+ },
+ {
+  "file": "audio/hujayra-0-0-2.mp3",
+  "s": "b",
+  "raw": "Hujayrani kichik uy deb tasavvur qiling: har bir qismining o'z vazifasi bor.",
+  "text": "Hujayrani kichik uy deb tasavvur qiling: har bir qismining o'z vazifasi bor."
+ },
+ {
+  "file": "audio/hujayra-0-0-3.mp3",
+  "s": "b",
+  "raw": "Yadro — boshqaruv markazi, mitoxondriya — energiya stansiyasi, ribosoma oqsil yasaydi, membrana esa eshik vazifasini bajaradi.",
+  "text": "Yadro — boshqaruv markazi, mitoxondriya — energiya stansiyasi, ribosoma oqsil yasaydi, membrana esa eshik vazifasini bajaradi."
+ },
+ {
+  "file": "audio/hujayra-0-0-4.mp3",
+  "s": "b",
+  "raw": "O'simlik hujayrasida yana xloroplast va qattiq hujayra devori bor. Fotosintez xloroplastda bo'ladi.",
+  "text": "O'simlik hujayrasida yana xloroplast va qattiq hujayra devori bor. Fotosintez xloroplastda bo'ladi."
+ },
+ {
+  "file": "audio/hujayra-0-0-5.mp3",
+  "s": "b",
+  "raw": "Odamning tana hujayralarida 46 ta, ya'ni 23 juft xromosoma bor.",
+  "text": "Odamning tana hujayralarida 46 ta, ya'ni 23 juft xromosoma bor."
+ },
+ {
+  "file": "audio/hujayra-1-0-1.mp3",
+  "s": "b",
+  "raw": "Endi hujayrani o'z hayotimizda ko'ramiz.",
+  "text": "Endi hujayrani o'z hayotimizda ko'ramiz."
+ },
+ {
+  "file": "audio/hujayra-1-0-2.mp3",
+  "s": "b",
+  "raw": "Yugurganingizda mitoxondriyalar energiya beradi, jarohat bitganda hujayralar bo'linadi, ko'zingiz rangi esa DNK orqali ota-onadan o'tadi.",
+  "text": "Yugurganingizda mitoxondriyalar energiya beradi, jarohat bitganda hujayralar bo'linadi, ko'zingiz rangi esa DNK orqali ota-onadan o'tadi."
+ },
+ {
+  "file": "audio/hujayra-2-0-1.mp3",
+  "s": "b",
+  "raw": "Misolni o'qiymiz: Hujayraning «energiya stansiyasi» qaysi organoid?",
+  "text": "Misolni o'qiymiz: Hujayraning energiya stansiyasi qaysi organoid?"
+ },
+ {
+  "file": "audio/hujayra-2-0-2.mp3",
+  "s": "b",
+  "raw": "Energiya ishlab chiqaradi",
+  "text": "Energiya ishlab chiqaradi"
+ },
+ {
+  "file": "audio/hujayra-2-0-3.mp3",
+  "s": "b",
+  "raw": "Nafas olish jarayoni shu yerda boradi",
+  "text": "Nafas olish jarayoni shu yerda boradi"
+ },
+ {
+  "file": "audio/hujayra-2-0-4.mp3",
+  "s": "b",
+  "raw": "Javob: Mitoxondriya.",
+  "text": "Javob: Mitoxondriya."
+ },
+ {
+  "file": "audio/hujayra-2-1-1.mp3",
+  "s": "b",
+  "raw": "Misolni o'qiymiz: Fotosintez qaysi organoidda bo'ladi?",
+  "text": "Misolni o'qiymiz: Fotosintez qaysi organoidda bo'ladi?"
+ },
+ {
+  "file": "audio/hujayra-2-1-2.mp3",
+  "s": "b",
+  "raw": "Faqat o'simlik hujayrasida bor",
+  "text": "Faqat o'simlik hujayrasida bor"
+ },
+ {
+  "file": "audio/hujayra-2-1-3.mp3",
+  "s": "b",
+  "raw": "Yashil pigment — xlorofill",
+  "text": "Yashil pigment — xlorofill"
+ },
+ {
+  "file": "audio/hujayra-2-1-4.mp3",
+  "s": "b",
+  "raw": "Javob: Xloroplast.",
+  "text": "Javob: Xloroplast."
+ },
+ {
+  "file": "audio/hujayra-2-2-1.mp3",
+  "s": "b",
+  "raw": "Misolni o'qiymiz: Odamning jinsiy hujayrasida nechta xromosoma bor?",
+  "text": "Misolni o'qiymiz: Odamning jinsiy hujayrasida nechta xromosoma bor?"
+ },
+ {
+  "file": "audio/hujayra-2-2-2.mp3",
+  "s": "b",
+  "raw": "Tana hujayrasida 46 ta",
+  "text": "Tana hujayrasida 46 ta"
+ },
+ {
+  "file": "audio/hujayra-2-2-3.mp3",
+  "s": "b",
+  "raw": "Jinsiy hujayrada ikki baravar kam",
+  "text": "Jinsiy hujayrada ikki baravar kam"
+ },
+ {
+  "file": "audio/hujayra-2-2-4.mp3",
+  "s": "b",
+  "raw": "Javob: 23 ta.",
+  "text": "Javob: 23 ta."
+ },
+ {
+  "file": "audio/hujayra-3-0-1.mp3",
+  "s": "b",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman."
+ },
+ {
+  "file": "audio/hujayra-3-0-2.mp3",
+  "s": "b",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing."
+ },
+ {
+  "file": "audio/mol-0-0-1.mp3",
+  "s": "k",
+  "raw": "Salom! Bugun kimyoning eng muhim tushunchasi — mol bilan tanishamiz.",
+  "text": "Salom! Bugun kimyoning eng muhim tushunchasi — mol bilan tanishamiz."
+ },
+ {
+  "file": "audio/mol-0-0-2.mp3",
+  "s": "k",
+  "raw": "Do'konda bir dyujina — o'n ikki dona degani. Kimyoda ham shunday sanoq birligi bor — mol.",
+  "text": "Do'konda bir dyujina — o'n ikki dona degani. Kimyoda ham shunday sanoq birligi bor — mol."
+ },
+ {
+  "file": "audio/mol-0-0-3.mp3",
+  "s": "k",
+  "raw": "Bir mol — bu olti butun yuzdan ikki karra o'nning yigirma uchinchi darajasi ta zarracha. Bu Avogadro soni.",
+  "text": "Bir mol — bu olti butun yuzdan ikki karra o'nning yigirma uchinchi darajasi ta zarracha. Bu Avogadro soni."
+ },
+ {
+  "file": "audio/mol-0-0-4.mp3",
+  "s": "k",
+  "raw": "Molyar massani topish uchun atom massalarini qo'shamiz. Suvda ikkita vodorod va bitta kislorod: ikki qo'shuv o'n olti — o'n sakkiz gramm mol.",
+  "text": "Molyar massani topish uchun atom massalarini qo'shamiz. Suvda ikkita vodorod va bitta kislorod: ikki qo'shuv o'n olti — o'n sakkiz gramm mol."
+ },
+ {
+  "file": "audio/mol-0-0-5.mp3",
+  "s": "k",
+  "raw": "Modda miqdori — massani molyar massaga bo'lganimiz.",
+  "text": "Modda miqdori — massani molyar massaga bo'lganimiz."
+ },
+ {
+  "file": "audio/mol-1-0-1.mp3",
+  "s": "k",
+  "raw": "Mol hayotda qanday ko'rinishini ko'ramiz.",
+  "text": "Mol hayotda qanday ko'rinishini ko'ramiz."
+ },
+ {
+  "file": "audio/mol-1-0-2.mp3",
+  "s": "k",
+  "raw": "Taxminan bir stakan, ya'ni bir yuz sakson gramm suv — o'n mol. Bu juda katta miqdordagi molekula degani.",
+  "text": "Taxminan bir stakan, ya'ni bir yuz sakson gramm suv — o'n mol. Bu juda katta miqdordagi molekula degani."
+ },
+ {
+  "file": "audio/mol-1-0-3.mp3",
+  "s": "k",
+  "raw": "Normal sharoitda har qanday gazning bir moli yigirma ikki butun o'ndan to'rt litr joy egallaydi.",
+  "text": "Normal sharoitda har qanday gazning bir moli yigirma ikki butun o'ndan to'rt litr joy egallaydi."
+ },
+ {
+  "file": "audio/mol-2-0-1.mp3",
+  "s": "k",
+  "raw": "Misolni o'qiymiz: CO₂ ning molyar massasi?",
+  "text": "Misolni o'qiymiz: CO 2 ning molyar massasi?"
+ },
+ {
+  "file": "audio/mol-2-0-2.mp3",
+  "s": "k",
+  "raw": "C = 12, O = 16",
+  "text": "C teng 12, O teng 16"
+ },
+ {
+  "file": "audio/mol-2-0-3.mp3",
+  "s": "k",
+  "raw": "12 + 2 · 16",
+  "text": "12 plyus 2 karra 16"
+ },
+ {
+  "file": "audio/mol-2-0-4.mp3",
+  "s": "k",
+  "raw": "Javob: 44 g/mol.",
+  "text": "Javob: 44 gramm taqsim mol."
+ },
+ {
+  "file": "audio/mol-2-1-1.mp3",
+  "s": "k",
+  "raw": "Misolni o'qiymiz: 36 g suv necha mol?",
+  "text": "Misolni o'qiymiz: 36 gramm suv necha mol?"
+ },
+ {
+  "file": "audio/mol-2-1-2.mp3",
+  "s": "k",
+  "raw": "M(H₂O) = 18 g/mol",
+  "text": "H 2 O ning molyar massasi teng 18 gramm taqsim mol"
+ },
+ {
+  "file": "audio/mol-2-1-3.mp3",
+  "s": "k",
+  "raw": "n = 36 : 18",
+  "text": "n teng 36 bo'lingan 18"
+ },
+ {
+  "file": "audio/mol-2-1-4.mp3",
+  "s": "k",
+  "raw": "Javob: 2 mol.",
+  "text": "Javob: 2 mol."
+ },
+ {
+  "file": "audio/mol-2-2-1.mp3",
+  "s": "k",
+  "raw": "Misolni o'qiymiz: 2 mol kislorod (O₂) massasi?",
+  "text": "Misolni o'qiymiz: 2 mol kislorod (O 2 ) massasi?"
+ },
+ {
+  "file": "audio/mol-2-2-2.mp3",
+  "s": "k",
+  "raw": "M(O₂) = 2 · 16 = 32 g/mol",
+  "text": "O 2 ning molyar massasi teng 2 karra 16 teng 32 gramm taqsim mol"
+ },
+ {
+  "file": "audio/mol-2-2-3.mp3",
+  "s": "k",
+  "raw": "m = 2 · 32",
+  "text": "m teng 2 karra 32"
+ },
+ {
+  "file": "audio/mol-2-2-4.mp3",
+  "s": "k",
+  "raw": "Javob: 64 g.",
+  "text": "Javob: 64 gramm."
+ },
+ {
+  "file": "audio/mol-3-0-1.mp3",
+  "s": "k",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman."
+ },
+ {
+  "file": "audio/mol-3-0-2.mp3",
+  "s": "k",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing."
+ },
+ {
+  "file": "audio/presentsimple-0-0-1.mp3",
+  "s": "i",
+  "raw": "Salom! Bugun Present Simple — oddiy hozirgi zamonni o'rganamiz.",
+  "text": "Salom! Bugun Present Simple — oddiy hozirgi zamonni o'rganamiz."
+ },
+ {
+  "file": "audio/presentsimple-0-0-2.mp3",
+  "s": "i",
+  "raw": "Present Simple odatiy, doim takrorlanadigan ishlar uchun ishlatiladi. I play football every day — men har kuni futbol o'ynayman.",
+  "text": "Present Simple odatiy, doim takrorlanadigan ishlar uchun ishlatiladi. I play football every day — men har kuni futbol o'ynayman."
+ },
+ {
+  "file": "audio/presentsimple-0-0-3.mp3",
+  "s": "i",
+  "raw": "Eng muhim qoida: he, she, it bilan fe'lga s qo'shiladi. I play, lekin she plays.",
+  "text": "Eng muhim qoida: he, she, it bilan fe'lga s qo'shiladi. I play, lekin she plays."
+ },
+ {
+  "file": "audio/presentsimple-0-0-4.mp3",
+  "s": "i",
+  "raw": "I, you, we, they bilan — play. He, she, it bilan — plays.",
+  "text": "I, you, we, they bilan — play. He, she, it bilan — plays."
+ },
+ {
+  "file": "audio/presentsimple-0-0-5.mp3",
+  "s": "i",
+  "raw": "Inkor va so'roqda does yordam beradi, fe'l esa s siz qoladi: she doesn't play, does she play?",
+  "text": "Inkor va so'roqda does yordam beradi, fe'l esa s siz qoladi: she doesn't play, does she play?"
+ },
+ {
+  "file": "audio/presentsimple-1-0-1.mp3",
+  "s": "i",
+  "raw": "Ba'zi so'zlar Present Simple'ni darhol ko'rsatib beradi.",
+  "text": "Ba'zi so'zlar Present Simple'ni darhol ko'rsatib beradi."
+ },
+ {
+  "file": "audio/presentsimple-1-0-2.mp3",
+  "s": "i",
+  "raw": "Every day, usually, always kabi so'zlar — Present Simple belgisi.",
+  "text": "Every day, usually, always kabi so'zlar — Present Simple belgisi."
+ },
+ {
+  "file": "audio/presentsimple-1-0-3.mp3",
+  "s": "i",
+  "raw": "Doimiy haqiqatlar ham shu zamonda aytiladi: The sun rises in the east — quyosh sharqdan chiqadi.",
+  "text": "Doimiy haqiqatlar ham shu zamonda aytiladi: The sun rises in the east — quyosh sharqdan chiqadi."
+ },
+ {
+  "file": "audio/presentsimple-2-0-1.mp3",
+  "s": "i",
+  "raw": "Misolni o'qiymiz: My brother ___ (watch) TV every evening.",
+  "text": "Misolni o'qiymiz: My brother … bo'sh joy … (watch) TV every evening."
+ },
+ {
+  "file": "audio/presentsimple-2-0-2.mp3",
+  "s": "i",
+  "raw": "My brother — bu he",
+  "text": "My brother — bu he"
+ },
+ {
+  "file": "audio/presentsimple-2-0-3.mp3",
+  "s": "i",
+  "raw": "he bilan fe'lga -es qo'shiladi: watch → watches",
+  "text": "he bilan fe'lga -es qo'shiladi: watch , watches"
+ },
+ {
+  "file": "audio/presentsimple-2-0-4.mp3",
+  "s": "i",
+  "raw": "Javob: watches.",
+  "text": "Javob: watches."
+ },
+ {
+  "file": "audio/presentsimple-2-1-1.mp3",
+  "s": "i",
+  "raw": "Misolni o'qiymiz: She ___ like coffee. (inkor)",
+  "text": "Misolni o'qiymiz: She … bo'sh joy … like coffee. (inkor)"
+ },
+ {
+  "file": "audio/presentsimple-2-1-2.mp3",
+  "s": "i",
+  "raw": "Inkor: does + not + fe'l",
+  "text": "Inkor: does plyus not plyus fe'l"
+ },
+ {
+  "file": "audio/presentsimple-2-1-3.mp3",
+  "s": "i",
+  "raw": "Fe'l -s siz qoladi",
+  "text": "Fe'l -s siz qoladi"
+ },
+ {
+  "file": "audio/presentsimple-2-1-4.mp3",
+  "s": "i",
+  "raw": "Javob: doesn't.",
+  "text": "Javob: doesn't."
+ },
+ {
+  "file": "audio/presentsimple-2-2-1.mp3",
+  "s": "i",
+  "raw": "Misolni o'qiymiz: ___ they live in Tashkent?",
+  "text": "Misolni o'qiymiz: … bo'sh joy … they live in Tashkent?"
+ },
+ {
+  "file": "audio/presentsimple-2-2-2.mp3",
+  "s": "i",
+  "raw": "they bilan so'roq — do",
+  "text": "they bilan so'roq — do"
+ },
+ {
+  "file": "audio/presentsimple-2-2-3.mp3",
+  "s": "i",
+  "raw": "he, she, it bo'lsa — does",
+  "text": "he, she, it bo'lsa — does"
+ },
+ {
+  "file": "audio/presentsimple-2-2-4.mp3",
+  "s": "i",
+  "raw": "Javob: Do.",
+  "text": "Javob: Do."
+ },
+ {
+  "file": "audio/presentsimple-3-0-1.mp3",
+  "s": "i",
+  "raw": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman.",
+  "text": "Endi o'zingiz yechib ko'ring. Xato qilsangiz, men qadam-baqadam tushuntiraman."
+ },
+ {
+  "file": "audio/presentsimple-3-0-2.mp3",
+  "s": "i",
+  "raw": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing.",
+  "text": "Testdan oldin mavzuni o'z so'zlaringiz bilan yozib ko'ring. Keyin Testni boshlash tugmasini bosing."
+ }
+]
