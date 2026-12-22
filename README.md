@@ -3,6 +3,8 @@
 O'zbek tilidagi o'quv ilovasi: darslar, testlar va har bir xatoni qadam-baqadam tushuntirish.
 Maqsad: o'quv markazidagi sifat va tartibni arzon narxda berish.
 
+**Sinab ko'rish:** https://spardayev428-cyber.github.io/mezon/
+
 > Holati: **erta prototip**. Ko'p qismlari hali sinov bosqichida.
 
 ## Nega
